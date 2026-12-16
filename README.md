@@ -1,4 +1,4 @@
-# E-commerce & Digital Marketing Analytics
+# E-commerce & Digital Marketing Analytics Project
 
 I ran a Shopify store end to end, from product listings to paid acquisition, and used its data to decide where each advertising dollar should go. This repository documents what I did and contains the analysis toolkit I use to evaluate paid social campaigns.
 
