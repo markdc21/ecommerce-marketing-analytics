@@ -1,0 +1,367 @@
+Day,Campaign name,Ad set name,Ad name,Amount spent (USD),Impressions,Link clicks,Purchases,Purchases conversion value
+2025-03-01,Spring launch,Prospecting - Broad,UGC video A,7.87,660,18,1,20.44
+2025-03-01,Spring launch,Prospecting - Broad,UGC video B,8.88,622,12,0,0.0
+2025-03-01,Spring launch,Prospecting - Interests,Static carousel,6.25,396,8,0,0.0
+2025-03-01,Spring launch,Prospecting - Interests,Lifestyle image,8.11,543,3,0,0.0
+2025-03-01,Spring launch,Retargeting - 7 day,Discount offer,2.13,135,4,0,0.0
+2025-03-01,Spring launch,Retargeting - 7 day,Social proof,2.71,164,6,1,34.83
+2025-03-02,Spring launch,Prospecting - Broad,UGC video A,6.33,429,6,0,0.0
+2025-03-02,Spring launch,Prospecting - Broad,UGC video B,7.72,585,7,0,0.0
+2025-03-02,Spring launch,Prospecting - Interests,Static carousel,6.35,390,2,0,0.0
+2025-03-02,Spring launch,Prospecting - Interests,Lifestyle image,5.13,335,3,0,0.0
+2025-03-02,Spring launch,Retargeting - 7 day,Discount offer,3.4,225,9,1,39.05
+2025-03-02,Spring launch,Retargeting - 7 day,Social proof,2.58,163,2,0,0.0
+2025-03-03,Spring launch,Prospecting - Broad,UGC video A,4.04,276,7,0,0.0
+2025-03-03,Spring launch,Prospecting - Broad,UGC video B,7.9,605,9,0,0.0
+2025-03-03,Spring launch,Prospecting - Interests,Static carousel,4.57,372,4,0,0.0
+2025-03-03,Spring launch,Prospecting - Interests,Lifestyle image,7.82,546,5,0,0.0
+2025-03-03,Spring launch,Retargeting - 7 day,Discount offer,2.61,196,5,0,0.0
+2025-03-03,Spring launch,Retargeting - 7 day,Social proof,2.82,246,4,0,0.0
+2025-03-04,Spring launch,Prospecting - Broad,UGC video A,5.41,378,9,0,0.0
+2025-03-04,Spring launch,Prospecting - Broad,UGC video B,7.92,519,7,0,0.0
+2025-03-04,Spring launch,Prospecting - Interests,Static carousel,4.83,364,1,0,0.0
+2025-03-04,Spring launch,Prospecting - Interests,Lifestyle image,6.31,483,4,0,0.0
+2025-03-04,Spring launch,Retargeting - 7 day,Discount offer,3.39,221,5,0,0.0
+2025-03-04,Spring launch,Retargeting - 7 day,Social proof,3.26,306,4,0,0.0
+2025-03-05,Spring launch,Prospecting - Broad,UGC video A,8.81,595,14,0,0.0
+2025-03-05,Spring launch,Prospecting - Broad,UGC video B,8.85,665,12,0,0.0
+2025-03-05,Spring launch,Prospecting - Interests,Static carousel,5.36,443,8,0,0.0
+2025-03-05,Spring launch,Prospecting - Interests,Lifestyle image,5.01,337,3,0,0.0
+2025-03-05,Spring launch,Retargeting - 7 day,Discount offer,3.71,262,9,0,0.0
+2025-03-05,Spring launch,Retargeting - 7 day,Social proof,3.25,189,5,0,0.0
+2025-03-06,Spring launch,Prospecting - Broad,UGC video A,6.08,420,9,0,0.0
+2025-03-06,Spring launch,Prospecting - Broad,UGC video B,4.72,279,4,0,0.0
+2025-03-06,Spring launch,Prospecting - Interests,Static carousel,8.63,652,6,0,0.0
+2025-03-06,Spring launch,Prospecting - Interests,Lifestyle image,4.11,372,3,0,0.0
+2025-03-06,Spring launch,Retargeting - 7 day,Discount offer,2.17,120,3,1,29.09
+2025-03-06,Spring launch,Retargeting - 7 day,Social proof,2.95,202,4,0,0.0
+2025-03-07,Spring launch,Prospecting - Broad,UGC video A,6.19,451,12,1,36.57
+2025-03-07,Spring launch,Prospecting - Broad,UGC video B,6.77,635,11,0,0.0
+2025-03-07,Spring launch,Prospecting - Interests,Static carousel,7.3,416,6,0,0.0
+2025-03-07,Spring launch,Prospecting - Interests,Lifestyle image,8.58,737,2,0,0.0
+2025-03-07,Spring launch,Retargeting - 7 day,Discount offer,2.74,221,8,0,0.0
+2025-03-07,Spring launch,Retargeting - 7 day,Social proof,3.91,264,6,0,0.0
+2025-03-08,Spring launch,Prospecting - Broad,UGC video A,8.68,582,7,0,0.0
+2025-03-08,Spring launch,Prospecting - Broad,UGC video B,8.96,624,11,1,36.93
+2025-03-08,Spring launch,Prospecting - Interests,Static carousel,6.59,396,6,0,0.0
+2025-03-08,Spring launch,Prospecting - Interests,Lifestyle image,5.87,394,5,0,0.0
+2025-03-08,Spring launch,Retargeting - 7 day,Discount offer,3.87,343,6,1,36.38
+2025-03-08,Spring launch,Retargeting - 7 day,Social proof,2.36,139,5,0,0.0
+2025-03-09,Spring launch,Prospecting - Broad,UGC video A,5.55,363,13,0,0.0
+2025-03-09,Spring launch,Prospecting - Broad,UGC video B,4.72,321,3,0,0.0
+2025-03-09,Spring launch,Prospecting - Interests,Static carousel,7.39,746,8,0,0.0
+2025-03-09,Spring launch,Prospecting - Interests,Lifestyle image,6.91,564,7,0,0.0
+2025-03-09,Spring launch,Retargeting - 7 day,Discount offer,3.48,247,4,1,33.64
+2025-03-09,Spring launch,Retargeting - 7 day,Social proof,2.6,162,5,1,36.61
+2025-03-10,Spring launch,Prospecting - Broad,UGC video A,8.62,636,14,1,28.24
+2025-03-10,Spring launch,Prospecting - Broad,UGC video B,4.7,325,9,0,0.0
+2025-03-10,Spring launch,Prospecting - Interests,Static carousel,8.67,645,7,0,0.0
+2025-03-10,Spring launch,Prospecting - Interests,Lifestyle image,4.09,249,4,0,0.0
+2025-03-10,Spring launch,Retargeting - 7 day,Discount offer,2.47,180,5,1,57.9
+2025-03-10,Spring launch,Retargeting - 7 day,Social proof,2.83,230,6,1,24.8
+2025-03-11,Spring launch,Prospecting - Broad,UGC video A,5.24,458,12,1,64.15
+2025-03-11,Spring launch,Prospecting - Broad,UGC video B,4.33,326,3,0,0.0
+2025-03-11,Spring launch,Prospecting - Interests,Static carousel,5.55,410,8,0,0.0
+2025-03-11,Spring launch,Prospecting - Interests,Lifestyle image,5.42,394,1,0,0.0
+2025-03-11,Spring launch,Retargeting - 7 day,Discount offer,2.11,145,1,0,0.0
+2025-03-11,Spring launch,Retargeting - 7 day,Social proof,3.36,234,4,0,0.0
+2025-03-12,Spring launch,Prospecting - Broad,UGC video A,8.38,666,8,0,0.0
+2025-03-12,Spring launch,Prospecting - Broad,UGC video B,5.18,285,4,0,0.0
+2025-03-12,Spring launch,Prospecting - Interests,Static carousel,4.25,360,6,0,0.0
+2025-03-12,Spring launch,Prospecting - Interests,Lifestyle image,8.62,820,10,1,28.01
+2025-03-12,Spring launch,Retargeting - 7 day,Discount offer,3.6,248,8,1,37.07
+2025-03-12,Spring launch,Retargeting - 7 day,Social proof,3.07,214,8,0,0.0
+2025-03-13,Spring launch,Prospecting - Broad,UGC video A,5.93,412,7,0,0.0
+2025-03-13,Spring launch,Prospecting - Broad,UGC video B,6.39,435,5,0,0.0
+2025-03-13,Spring launch,Prospecting - Interests,Static carousel,5.83,437,4,0,0.0
+2025-03-13,Spring launch,Prospecting - Interests,Lifestyle image,5.48,330,5,0,0.0
+2025-03-13,Spring launch,Retargeting - 7 day,Discount offer,2.66,178,7,0,0.0
+2025-03-13,Spring launch,Retargeting - 7 day,Social proof,3.61,269,7,0,0.0
+2025-03-14,Spring launch,Prospecting - Broad,UGC video A,7.67,659,16,1,38.63
+2025-03-14,Spring launch,Prospecting - Broad,UGC video B,7.07,456,8,0,0.0
+2025-03-14,Spring launch,Prospecting - Interests,Static carousel,8.68,625,12,1,51.6
+2025-03-14,Spring launch,Prospecting - Interests,Lifestyle image,7.91,627,10,0,0.0
+2025-03-14,Spring launch,Retargeting - 7 day,Discount offer,3.18,251,8,0,0.0
+2025-03-14,Spring launch,Retargeting - 7 day,Social proof,3.13,205,5,0,0.0
+2025-03-15,Spring launch,Prospecting - Broad,UGC video A,7.82,527,11,0,0.0
+2025-03-15,Spring launch,Prospecting - Broad,UGC video B,8.66,570,5,0,0.0
+2025-03-15,Spring launch,Prospecting - Interests,Static carousel,7.29,464,7,0,0.0
+2025-03-15,Spring launch,Prospecting - Interests,Lifestyle image,5.67,391,5,0,0.0
+2025-03-15,Spring launch,Retargeting - 7 day,Discount offer,2.73,199,3,0,0.0
+2025-03-15,Spring launch,Retargeting - 7 day,Social proof,3.87,325,7,1,31.31
+2025-03-16,Spring launch,Prospecting - Broad,UGC video A,8.68,602,12,0,0.0
+2025-03-16,Spring launch,Prospecting - Broad,UGC video B,8.93,568,14,0,0.0
+2025-03-16,Spring launch,Prospecting - Interests,Static carousel,8.25,607,4,0,0.0
+2025-03-16,Spring launch,Prospecting - Interests,Lifestyle image,7.43,522,4,0,0.0
+2025-03-16,Spring launch,Retargeting - 7 day,Discount offer,2.59,239,6,0,0.0
+2025-03-16,Spring launch,Retargeting - 7 day,Social proof,3.84,263,3,2,72.24
+2025-03-17,Spring launch,Prospecting - Broad,UGC video A,8.18,531,23,1,39.24
+2025-03-17,Spring launch,Prospecting - Broad,UGC video B,4.45,307,1,0,0.0
+2025-03-17,Spring launch,Prospecting - Interests,Static carousel,4.72,327,2,0,0.0
+2025-03-17,Spring launch,Prospecting - Interests,Lifestyle image,7.28,540,0,0,0.0
+2025-03-17,Spring launch,Retargeting - 7 day,Discount offer,2.1,210,8,0,0.0
+2025-03-17,Spring launch,Retargeting - 7 day,Social proof,3.7,292,9,1,39.78
+2025-03-18,Spring launch,Prospecting - Broad,UGC video A,7.49,449,4,0,0.0
+2025-03-18,Spring launch,Prospecting - Broad,UGC video B,4.62,335,6,0,0.0
+2025-03-18,Spring launch,Prospecting - Interests,Static carousel,8.26,644,9,0,0.0
+2025-03-18,Spring launch,Prospecting - Interests,Lifestyle image,5.35,343,7,0,0.0
+2025-03-18,Spring launch,Retargeting - 7 day,Discount offer,2.11,176,2,0,0.0
+2025-03-18,Spring launch,Retargeting - 7 day,Social proof,3.42,215,2,0,0.0
+2025-03-19,Spring launch,Prospecting - Broad,UGC video A,8.9,701,18,1,40.96
+2025-03-19,Spring launch,Prospecting - Broad,UGC video B,4.73,283,3,0,0.0
+2025-03-19,Spring launch,Prospecting - Interests,Static carousel,7.5,562,10,0,0.0
+2025-03-19,Spring launch,Prospecting - Interests,Lifestyle image,6.54,445,4,0,0.0
+2025-03-19,Spring launch,Retargeting - 7 day,Discount offer,2.27,158,3,0,0.0
+2025-03-19,Spring launch,Retargeting - 7 day,Social proof,3.22,230,5,0,0.0
+2025-03-20,Spring launch,Prospecting - Broad,UGC video A,5.09,516,9,0,0.0
+2025-03-20,Spring launch,Prospecting - Broad,UGC video B,6.09,340,3,0,0.0
+2025-03-20,Spring launch,Prospecting - Interests,Static carousel,6.83,517,6,0,0.0
+2025-03-20,Spring launch,Prospecting - Interests,Lifestyle image,5.58,418,4,0,0.0
+2025-03-20,Spring launch,Retargeting - 7 day,Discount offer,3.25,169,5,0,0.0
+2025-03-20,Spring launch,Retargeting - 7 day,Social proof,3.77,248,6,0,0.0
+2025-03-21,Spring launch,Prospecting - Broad,UGC video A,8.0,538,15,0,0.0
+2025-03-21,Spring launch,Prospecting - Broad,UGC video B,4.58,298,7,0,0.0
+2025-03-21,Spring launch,Prospecting - Interests,Static carousel,5.4,362,2,0,0.0
+2025-03-21,Spring launch,Prospecting - Interests,Lifestyle image,7.71,578,7,0,0.0
+2025-03-21,Spring launch,Retargeting - 7 day,Discount offer,2.74,173,5,0,0.0
+2025-03-21,Spring launch,Retargeting - 7 day,Social proof,2.73,211,12,1,32.96
+2025-03-22,Spring launch,Prospecting - Broad,UGC video A,7.44,683,13,1,37.23
+2025-03-22,Spring launch,Prospecting - Broad,UGC video B,5.05,343,3,0,0.0
+2025-03-22,Spring launch,Prospecting - Interests,Static carousel,8.18,474,5,0,0.0
+2025-03-22,Spring launch,Prospecting - Interests,Lifestyle image,8.95,657,5,0,0.0
+2025-03-22,Spring launch,Retargeting - 7 day,Discount offer,2.16,151,4,0,0.0
+2025-03-22,Spring launch,Retargeting - 7 day,Social proof,2.3,189,7,0,0.0
+2025-03-23,Spring launch,Prospecting - Broad,UGC video A,5.16,338,7,0,0.0
+2025-03-23,Spring launch,Prospecting - Broad,UGC video B,6.47,520,6,0,0.0
+2025-03-23,Spring launch,Prospecting - Interests,Static carousel,7.19,526,7,0,0.0
+2025-03-23,Spring launch,Prospecting - Interests,Lifestyle image,4.29,358,3,0,0.0
+2025-03-23,Spring launch,Retargeting - 7 day,Discount offer,3.69,244,9,1,37.22
+2025-03-23,Spring launch,Retargeting - 7 day,Social proof,3.82,305,10,0,0.0
+2025-03-24,Spring launch,Prospecting - Broad,UGC video A,6.49,500,7,0,0.0
+2025-03-24,Spring launch,Prospecting - Broad,UGC video B,8.59,608,6,0,0.0
+2025-03-24,Spring launch,Prospecting - Interests,Static carousel,4.96,362,7,0,0.0
+2025-03-24,Spring launch,Prospecting - Interests,Lifestyle image,5.54,498,0,0,0.0
+2025-03-24,Spring launch,Retargeting - 7 day,Discount offer,2.56,209,7,2,99.26
+2025-03-24,Spring launch,Retargeting - 7 day,Social proof,3.52,239,7,2,63.71
+2025-03-25,Spring launch,Prospecting - Broad,UGC video A,4.57,253,5,0,0.0
+2025-03-25,Spring launch,Prospecting - Broad,UGC video B,7.27,422,12,0,0.0
+2025-03-25,Spring launch,Prospecting - Interests,Static carousel,7.67,716,3,0,0.0
+2025-03-25,Spring launch,Prospecting - Interests,Lifestyle image,6.45,412,3,1,42.64
+2025-03-25,Spring launch,Retargeting - 7 day,Discount offer,3.59,216,6,1,42.87
+2025-03-25,Spring launch,Retargeting - 7 day,Social proof,3.65,244,5,0,0.0
+2025-03-26,Spring launch,Prospecting - Broad,UGC video A,4.55,314,8,1,30.74
+2025-03-26,Spring launch,Prospecting - Broad,UGC video B,7.7,498,3,0,0.0
+2025-03-26,Spring launch,Prospecting - Interests,Static carousel,7.11,541,1,0,0.0
+2025-03-26,Spring launch,Prospecting - Interests,Lifestyle image,7.39,494,4,0,0.0
+2025-03-26,Spring launch,Retargeting - 7 day,Discount offer,3.34,280,11,0,0.0
+2025-03-26,Spring launch,Retargeting - 7 day,Social proof,3.71,281,7,0,0.0
+2025-03-27,Spring launch,Prospecting - Broad,UGC video A,5.37,394,6,0,0.0
+2025-03-27,Spring launch,Prospecting - Broad,UGC video B,5.71,518,10,3,111.23
+2025-03-27,Spring launch,Prospecting - Interests,Static carousel,6.87,652,6,1,54.63
+2025-03-27,Spring launch,Prospecting - Interests,Lifestyle image,4.67,269,0,0,0.0
+2025-03-27,Spring launch,Retargeting - 7 day,Discount offer,2.4,164,4,0,0.0
+2025-03-27,Spring launch,Retargeting - 7 day,Social proof,2.69,201,9,1,29.88
+2025-03-28,Spring launch,Prospecting - Broad,UGC video A,5.42,391,6,0,0.0
+2025-03-28,Spring launch,Prospecting - Broad,UGC video B,8.55,659,12,0,0.0
+2025-03-28,Spring launch,Prospecting - Interests,Static carousel,7.27,578,5,0,0.0
+2025-03-28,Spring launch,Prospecting - Interests,Lifestyle image,4.78,254,2,0,0.0
+2025-03-28,Spring launch,Retargeting - 7 day,Discount offer,3.57,228,6,2,67.39
+2025-03-28,Spring launch,Retargeting - 7 day,Social proof,2.37,152,1,0,0.0
+2025-03-29,Spring launch,Prospecting - Broad,UGC video A,8.78,599,12,0,0.0
+2025-03-29,Spring launch,Prospecting - Broad,UGC video B,8.8,712,5,0,0.0
+2025-03-29,Spring launch,Prospecting - Interests,Static carousel,4.33,355,4,0,0.0
+2025-03-29,Spring launch,Prospecting - Interests,Lifestyle image,4.25,356,3,0,0.0
+2025-03-29,Spring launch,Retargeting - 7 day,Discount offer,3.4,278,6,0,0.0
+2025-03-29,Spring launch,Retargeting - 7 day,Social proof,2.83,202,2,0,0.0
+2025-03-30,Spring launch,Prospecting - Broad,UGC video A,4.01,295,6,0,0.0
+2025-03-30,Spring launch,Prospecting - Broad,UGC video B,6.16,462,10,0,0.0
+2025-03-30,Spring launch,Prospecting - Interests,Static carousel,5.61,594,6,0,0.0
+2025-03-30,Spring launch,Prospecting - Interests,Lifestyle image,5.14,352,6,0,0.0
+2025-03-30,Spring launch,Retargeting - 7 day,Discount offer,2.92,196,3,0,0.0
+2025-03-30,Spring launch,Retargeting - 7 day,Social proof,2.28,156,0,0,0.0
+2025-03-31,Spring launch,Prospecting - Broad,UGC video A,4.94,316,4,0,0.0
+2025-03-31,Spring launch,Prospecting - Broad,UGC video B,5.21,318,5,0,0.0
+2025-03-31,Spring launch,Prospecting - Interests,Static carousel,4.02,253,3,0,0.0
+2025-03-31,Spring launch,Prospecting - Interests,Lifestyle image,7.86,643,4,0,0.0
+2025-03-31,Spring launch,Retargeting - 7 day,Discount offer,2.91,160,9,0,0.0
+2025-03-31,Spring launch,Retargeting - 7 day,Social proof,3.63,230,7,0,0.0
+2025-04-01,Spring launch,Prospecting - Broad,UGC video A,5.08,332,6,0,0.0
+2025-04-01,Spring launch,Prospecting - Broad,UGC video B,4.15,397,2,0,0.0
+2025-04-01,Spring launch,Prospecting - Interests,Static carousel,7.63,439,6,0,0.0
+2025-04-01,Spring launch,Prospecting - Interests,Lifestyle image,8.45,505,2,0,0.0
+2025-04-01,Spring launch,Retargeting - 7 day,Discount offer,3.39,228,6,2,74.82
+2025-04-01,Spring launch,Retargeting - 7 day,Social proof,3.99,252,3,1,38.4
+2025-04-02,Spring launch,Prospecting - Broad,UGC video A,6.68,564,10,0,0.0
+2025-04-02,Spring launch,Prospecting - Broad,UGC video B,6.97,464,8,1,36.9
+2025-04-02,Spring launch,Prospecting - Interests,Static carousel,6.98,432,7,0,0.0
+2025-04-02,Spring launch,Prospecting - Interests,Lifestyle image,7.05,596,5,0,0.0
+2025-04-02,Spring launch,Retargeting - 7 day,Discount offer,3.45,213,8,2,75.08
+2025-04-02,Spring launch,Retargeting - 7 day,Social proof,2.02,157,4,0,0.0
+2025-04-03,Spring launch,Prospecting - Broad,UGC video A,4.47,305,6,0,0.0
+2025-04-03,Spring launch,Prospecting - Broad,UGC video B,4.75,404,4,0,0.0
+2025-04-03,Spring launch,Prospecting - Interests,Static carousel,8.29,566,4,0,0.0
+2025-04-03,Spring launch,Prospecting - Interests,Lifestyle image,7.67,545,4,0,0.0
+2025-04-03,Spring launch,Retargeting - 7 day,Discount offer,3.48,402,14,1,27.85
+2025-04-03,Spring launch,Retargeting - 7 day,Social proof,3.81,304,9,0,0.0
+2025-04-04,Spring launch,Prospecting - Broad,UGC video A,5.02,284,2,1,38.32
+2025-04-04,Spring launch,Prospecting - Broad,UGC video B,7.6,549,7,0,0.0
+2025-04-04,Spring launch,Prospecting - Interests,Static carousel,7.04,448,4,0,0.0
+2025-04-04,Spring launch,Prospecting - Interests,Lifestyle image,8.68,666,4,0,0.0
+2025-04-04,Spring launch,Retargeting - 7 day,Discount offer,2.79,198,3,0,0.0
+2025-04-04,Spring launch,Retargeting - 7 day,Social proof,2.68,174,3,0,0.0
+2025-04-05,Spring launch,Prospecting - Broad,UGC video A,7.77,548,9,0,0.0
+2025-04-05,Spring launch,Prospecting - Broad,UGC video B,4.93,373,5,0,0.0
+2025-04-05,Spring launch,Prospecting - Interests,Static carousel,4.23,352,8,0,0.0
+2025-04-05,Spring launch,Prospecting - Interests,Lifestyle image,6.48,642,4,0,0.0
+2025-04-05,Spring launch,Retargeting - 7 day,Discount offer,3.53,253,11,3,83.61
+2025-04-05,Spring launch,Retargeting - 7 day,Social proof,2.28,137,3,0,0.0
+2025-04-06,Spring launch,Prospecting - Broad,UGC video A,8.23,667,14,0,0.0
+2025-04-06,Spring launch,Prospecting - Broad,UGC video B,5.27,393,8,0,0.0
+2025-04-06,Spring launch,Prospecting - Interests,Static carousel,7.68,513,5,0,0.0
+2025-04-06,Spring launch,Prospecting - Interests,Lifestyle image,7.8,569,3,0,0.0
+2025-04-06,Spring launch,Retargeting - 7 day,Discount offer,2.24,165,2,0,0.0
+2025-04-06,Spring launch,Retargeting - 7 day,Social proof,3.69,295,6,0,0.0
+2025-04-07,Spring launch,Prospecting - Broad,UGC video A,5.23,327,10,1,29.33
+2025-04-07,Spring launch,Prospecting - Broad,UGC video B,6.65,397,4,0,0.0
+2025-04-07,Spring launch,Prospecting - Interests,Static carousel,8.7,611,9,0,0.0
+2025-04-07,Spring launch,Prospecting - Interests,Lifestyle image,6.45,472,4,0,0.0
+2025-04-07,Spring launch,Retargeting - 7 day,Discount offer,2.26,161,8,0,0.0
+2025-04-07,Spring launch,Retargeting - 7 day,Social proof,3.91,267,7,0,0.0
+2025-04-08,Spring launch,Prospecting - Broad,UGC video A,5.27,331,4,1,45.98
+2025-04-08,Spring launch,Prospecting - Broad,UGC video B,7.04,429,6,0,0.0
+2025-04-08,Spring launch,Prospecting - Interests,Static carousel,4.94,606,9,0,0.0
+2025-04-08,Spring launch,Prospecting - Interests,Lifestyle image,6.34,425,7,0,0.0
+2025-04-08,Spring launch,Retargeting - 7 day,Discount offer,2.1,125,5,0,0.0
+2025-04-08,Spring launch,Retargeting - 7 day,Social proof,3.5,236,4,1,28.98
+2025-04-09,Spring launch,Prospecting - Broad,UGC video A,7.2,516,20,0,0.0
+2025-04-09,Spring launch,Prospecting - Broad,UGC video B,4.31,271,2,0,0.0
+2025-04-09,Spring launch,Prospecting - Interests,Static carousel,7.16,495,9,0,0.0
+2025-04-09,Spring launch,Prospecting - Interests,Lifestyle image,7.63,470,5,0,0.0
+2025-04-09,Spring launch,Retargeting - 7 day,Discount offer,2.95,197,4,0,0.0
+2025-04-09,Spring launch,Retargeting - 7 day,Social proof,3.36,227,2,0,0.0
+2025-04-10,Spring launch,Prospecting - Broad,UGC video A,8.46,631,15,0,0.0
+2025-04-10,Spring launch,Prospecting - Broad,UGC video B,8.74,496,9,0,0.0
+2025-04-10,Spring launch,Prospecting - Interests,Static carousel,6.81,438,5,1,45.41
+2025-04-10,Spring launch,Prospecting - Interests,Lifestyle image,7.24,576,5,0,0.0
+2025-04-10,Spring launch,Retargeting - 7 day,Discount offer,2.25,153,5,0,0.0
+2025-04-10,Spring launch,Retargeting - 7 day,Social proof,3.33,225,4,0,0.0
+2025-04-11,Spring launch,Prospecting - Broad,UGC video A,7.89,738,13,1,38.47
+2025-04-11,Spring launch,Prospecting - Broad,UGC video B,5.38,403,5,0,0.0
+2025-04-11,Spring launch,Prospecting - Interests,Static carousel,8.55,577,6,0,0.0
+2025-04-11,Spring launch,Prospecting - Interests,Lifestyle image,8.76,909,6,0,0.0
+2025-04-11,Spring launch,Retargeting - 7 day,Discount offer,2.64,161,4,0,0.0
+2025-04-11,Spring launch,Retargeting - 7 day,Social proof,2.05,158,6,0,0.0
+2025-04-12,Spring launch,Prospecting - Broad,UGC video A,6.22,398,11,0,0.0
+2025-04-12,Spring launch,Prospecting - Broad,UGC video B,6.72,436,7,0,0.0
+2025-04-12,Spring launch,Prospecting - Interests,Static carousel,5.22,403,8,1,41.94
+2025-04-12,Spring launch,Prospecting - Interests,Lifestyle image,7.72,568,7,0,0.0
+2025-04-12,Spring launch,Retargeting - 7 day,Discount offer,2.91,171,5,0,0.0
+2025-04-12,Spring launch,Retargeting - 7 day,Social proof,2.52,168,3,0,0.0
+2025-04-13,Spring launch,Prospecting - Broad,UGC video A,8.08,496,7,0,0.0
+2025-04-13,Spring launch,Prospecting - Broad,UGC video B,5.68,380,8,0,0.0
+2025-04-13,Spring launch,Prospecting - Interests,Static carousel,7.87,668,6,2,69.83
+2025-04-13,Spring launch,Prospecting - Interests,Lifestyle image,6.11,311,5,1,40.19
+2025-04-13,Spring launch,Retargeting - 7 day,Discount offer,2.28,153,3,1,34.33
+2025-04-13,Spring launch,Retargeting - 7 day,Social proof,2.22,203,3,0,0.0
+2025-04-14,Spring launch,Prospecting - Broad,UGC video A,6.76,482,12,0,0.0
+2025-04-14,Spring launch,Prospecting - Broad,UGC video B,8.96,544,5,0,0.0
+2025-04-14,Spring launch,Prospecting - Interests,Static carousel,8.88,538,6,0,0.0
+2025-04-14,Spring launch,Prospecting - Interests,Lifestyle image,4.26,283,2,0,0.0
+2025-04-14,Spring launch,Retargeting - 7 day,Discount offer,3.66,295,8,0,0.0
+2025-04-14,Spring launch,Retargeting - 7 day,Social proof,3.5,259,6,1,38.92
+2025-04-15,Spring launch,Prospecting - Broad,UGC video A,8.4,516,8,0,0.0
+2025-04-15,Spring launch,Prospecting - Broad,UGC video B,4.34,291,0,0,0.0
+2025-04-15,Spring launch,Prospecting - Interests,Static carousel,6.18,456,1,0,0.0
+2025-04-15,Spring launch,Prospecting - Interests,Lifestyle image,8.12,587,3,0,0.0
+2025-04-15,Spring launch,Retargeting - 7 day,Discount offer,3.65,270,10,0,0.0
+2025-04-15,Spring launch,Retargeting - 7 day,Social proof,2.79,168,3,0,0.0
+2025-04-16,Spring launch,Prospecting - Broad,UGC video A,6.52,465,9,0,0.0
+2025-04-16,Spring launch,Prospecting - Broad,UGC video B,5.1,394,7,0,0.0
+2025-04-16,Spring launch,Prospecting - Interests,Static carousel,4.43,334,2,0,0.0
+2025-04-16,Spring launch,Prospecting - Interests,Lifestyle image,5.99,376,1,0,0.0
+2025-04-16,Spring launch,Retargeting - 7 day,Discount offer,2.9,203,8,2,43.24
+2025-04-16,Spring launch,Retargeting - 7 day,Social proof,2.44,183,3,0,0.0
+2025-04-17,Spring launch,Prospecting - Broad,UGC video A,6.83,556,15,1,34.29
+2025-04-17,Spring launch,Prospecting - Broad,UGC video B,4.25,362,5,0,0.0
+2025-04-17,Spring launch,Prospecting - Interests,Static carousel,6.09,440,7,0,0.0
+2025-04-17,Spring launch,Prospecting - Interests,Lifestyle image,5.93,402,4,0,0.0
+2025-04-17,Spring launch,Retargeting - 7 day,Discount offer,3.13,252,3,0,0.0
+2025-04-17,Spring launch,Retargeting - 7 day,Social proof,2.42,181,5,0,0.0
+2025-04-18,Spring launch,Prospecting - Broad,UGC video A,8.45,495,10,1,44.75
+2025-04-18,Spring launch,Prospecting - Broad,UGC video B,5.08,283,2,0,0.0
+2025-04-18,Spring launch,Prospecting - Interests,Static carousel,5.07,426,3,0,0.0
+2025-04-18,Spring launch,Prospecting - Interests,Lifestyle image,4.88,353,5,0,0.0
+2025-04-18,Spring launch,Retargeting - 7 day,Discount offer,2.72,222,5,0,0.0
+2025-04-18,Spring launch,Retargeting - 7 day,Social proof,3.22,247,9,1,18.0
+2025-04-19,Spring launch,Prospecting - Broad,UGC video A,4.54,437,10,0,0.0
+2025-04-19,Spring launch,Prospecting - Broad,UGC video B,8.26,593,12,0,0.0
+2025-04-19,Spring launch,Prospecting - Interests,Static carousel,8.98,736,7,0,0.0
+2025-04-19,Spring launch,Prospecting - Interests,Lifestyle image,8.74,578,7,0,0.0
+2025-04-19,Spring launch,Retargeting - 7 day,Discount offer,3.96,340,9,2,79.72
+2025-04-19,Spring launch,Retargeting - 7 day,Social proof,3.17,225,4,0,0.0
+2025-04-20,Spring launch,Prospecting - Broad,UGC video A,4.52,272,6,0,0.0
+2025-04-20,Spring launch,Prospecting - Broad,UGC video B,6.04,375,6,1,21.73
+2025-04-20,Spring launch,Prospecting - Interests,Static carousel,5.96,547,6,0,0.0
+2025-04-20,Spring launch,Prospecting - Interests,Lifestyle image,6.31,432,4,0,0.0
+2025-04-20,Spring launch,Retargeting - 7 day,Discount offer,2.69,193,3,0,0.0
+2025-04-20,Spring launch,Retargeting - 7 day,Social proof,3.45,242,4,0,0.0
+2025-04-21,Spring launch,Prospecting - Broad,UGC video A,7.78,564,15,2,87.19
+2025-04-21,Spring launch,Prospecting - Broad,UGC video B,4.26,252,3,1,32.39
+2025-04-21,Spring launch,Prospecting - Interests,Static carousel,4.02,314,4,0,0.0
+2025-04-21,Spring launch,Prospecting - Interests,Lifestyle image,4.13,252,4,0,0.0
+2025-04-21,Spring launch,Retargeting - 7 day,Discount offer,2.93,207,8,0,0.0
+2025-04-21,Spring launch,Retargeting - 7 day,Social proof,3.76,208,5,0,0.0
+2025-04-22,Spring launch,Prospecting - Broad,UGC video A,4.8,363,7,0,0.0
+2025-04-22,Spring launch,Prospecting - Broad,UGC video B,8.83,813,16,0,0.0
+2025-04-22,Spring launch,Prospecting - Interests,Static carousel,6.97,494,5,0,0.0
+2025-04-22,Spring launch,Prospecting - Interests,Lifestyle image,8.05,519,5,1,29.03
+2025-04-22,Spring launch,Retargeting - 7 day,Discount offer,2.85,337,9,0,0.0
+2025-04-22,Spring launch,Retargeting - 7 day,Social proof,3.59,283,5,0,0.0
+2025-04-23,Spring launch,Prospecting - Broad,UGC video A,8.37,615,13,0,0.0
+2025-04-23,Spring launch,Prospecting - Broad,UGC video B,7.45,597,10,0,0.0
+2025-04-23,Spring launch,Prospecting - Interests,Static carousel,7.09,490,5,0,0.0
+2025-04-23,Spring launch,Prospecting - Interests,Lifestyle image,5.07,368,2,0,0.0
+2025-04-23,Spring launch,Retargeting - 7 day,Discount offer,2.19,139,3,0,0.0
+2025-04-23,Spring launch,Retargeting - 7 day,Social proof,3.95,264,7,1,36.08
+2025-04-24,Spring launch,Prospecting - Broad,UGC video A,6.15,413,4,0,0.0
+2025-04-24,Spring launch,Prospecting - Broad,UGC video B,8.97,481,3,0,0.0
+2025-04-24,Spring launch,Prospecting - Interests,Static carousel,5.51,399,1,0,0.0
+2025-04-24,Spring launch,Prospecting - Interests,Lifestyle image,8.19,556,7,0,0.0
+2025-04-24,Spring launch,Retargeting - 7 day,Discount offer,3.07,236,7,0,0.0
+2025-04-24,Spring launch,Retargeting - 7 day,Social proof,2.89,182,9,0,0.0
+2025-04-25,Spring launch,Prospecting - Broad,UGC video A,4.95,335,12,0,0.0
+2025-04-25,Spring launch,Prospecting - Broad,UGC video B,8.34,523,10,2,65.2
+2025-04-25,Spring launch,Prospecting - Interests,Static carousel,4.63,314,3,0,0.0
+2025-04-25,Spring launch,Prospecting - Interests,Lifestyle image,8.49,501,6,0,0.0
+2025-04-25,Spring launch,Retargeting - 7 day,Discount offer,2.91,213,5,0,0.0
+2025-04-25,Spring launch,Retargeting - 7 day,Social proof,2.18,184,6,0,0.0
+2025-04-26,Spring launch,Prospecting - Broad,UGC video A,8.65,510,5,0,0.0
+2025-04-26,Spring launch,Prospecting - Broad,UGC video B,5.03,283,3,0,0.0
+2025-04-26,Spring launch,Prospecting - Interests,Static carousel,8.68,776,6,0,0.0
+2025-04-26,Spring launch,Prospecting - Interests,Lifestyle image,4.77,366,2,0,0.0
+2025-04-26,Spring launch,Retargeting - 7 day,Discount offer,3.82,249,8,0,0.0
+2025-04-26,Spring launch,Retargeting - 7 day,Social proof,3.6,195,7,1,50.31
+2025-04-27,Spring launch,Prospecting - Broad,UGC video A,4.45,241,5,1,38.25
+2025-04-27,Spring launch,Prospecting - Broad,UGC video B,7.85,578,6,0,0.0
+2025-04-27,Spring launch,Prospecting - Interests,Static carousel,7.27,596,6,0,0.0
+2025-04-27,Spring launch,Prospecting - Interests,Lifestyle image,7.61,491,8,0,0.0
+2025-04-27,Spring launch,Retargeting - 7 day,Discount offer,2.21,206,6,0,0.0
+2025-04-27,Spring launch,Retargeting - 7 day,Social proof,2.87,355,8,0,0.0
+2025-04-28,Spring launch,Prospecting - Broad,UGC video A,6.11,414,9,0,0.0
+2025-04-28,Spring launch,Prospecting - Broad,UGC video B,7.19,493,14,0,0.0
+2025-04-28,Spring launch,Prospecting - Interests,Static carousel,8.48,662,3,0,0.0
+2025-04-28,Spring launch,Prospecting - Interests,Lifestyle image,7.24,548,4,0,0.0
+2025-04-28,Spring launch,Retargeting - 7 day,Discount offer,3.71,261,6,0,0.0
+2025-04-28,Spring launch,Retargeting - 7 day,Social proof,3.34,266,5,0,0.0
+2025-04-29,Spring launch,Prospecting - Broad,UGC video A,8.06,572,14,0,0.0
+2025-04-29,Spring launch,Prospecting - Broad,UGC video B,5.08,485,4,0,0.0
+2025-04-29,Spring launch,Prospecting - Interests,Static carousel,7.13,752,12,0,0.0
+2025-04-29,Spring launch,Prospecting - Interests,Lifestyle image,4.55,410,2,0,0.0
+2025-04-29,Spring launch,Retargeting - 7 day,Discount offer,2.58,170,7,1,45.0
+2025-04-29,Spring launch,Retargeting - 7 day,Social proof,2.35,149,3,0,0.0
+2025-04-30,Spring launch,Prospecting - Broad,UGC video A,5.37,420,6,0,0.0
+2025-04-30,Spring launch,Prospecting - Broad,UGC video B,7.53,566,8,0,0.0
+2025-04-30,Spring launch,Prospecting - Interests,Static carousel,7.74,501,5,0,0.0
+2025-04-30,Spring launch,Prospecting - Interests,Lifestyle image,5.2,312,1,0,0.0
+2025-04-30,Spring launch,Retargeting - 7 day,Discount offer,2.78,284,10,0,0.0
+2025-04-30,Spring launch,Retargeting - 7 day,Social proof,2.55,180,4,0,0.0

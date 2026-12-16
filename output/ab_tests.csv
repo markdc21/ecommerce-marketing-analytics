@@ -1,0 +1,4 @@
+ad_set,variant_a,cvr_a,variant_b,cvr_b,lift,z,p_value,significant_95
+Prospecting - Broad,UGC video A,0.0298,UGC video B,0.0222,0.3388,0.7271,0.4672,False
+Prospecting - Interests,Static carousel,0.0176,Lifestyle image,0.0157,0.1173,0.1734,0.8624,False
+Retargeting - 7 day,Discount offer,0.0699,Social proof,0.0531,0.3156,0.911,0.3623,False

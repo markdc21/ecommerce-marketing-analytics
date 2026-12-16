@@ -1,0 +1,7 @@
+Ad set name,Ad name,spend,impressions,clicks,purchases,revenue,CTR,CPC,CVR,CPA,ROAS,profit,clears_breakeven,profit_per_dollar,recommended_spend,spend_change
+Retargeting - 7 day,Discount offer,177.88,13079,372,26,943.52,0.0284,0.4782,0.0699,6.8415,5.3043,389.6991,True,2.1908,449.0037,271.1237
+Retargeting - 7 day,Social proof,189.22,13544,320,17,576.81,0.0236,0.5913,0.0531,11.1306,3.0484,157.7629,True,0.8338,437.9262,248.7062
+Prospecting - Broad,UGC video A,402.0,28739,605,18,692.78,0.0211,0.6645,0.0298,22.3333,1.7233,14.7452,True,0.0367,525.973,123.973
+Prospecting - Broad,UGC video B,396.43,27748,405,9,304.38,0.0146,0.9788,0.0222,44.0478,0.7678,-213.3287,False,-0.5381,231.0916,-165.3384
+Prospecting - Interests,Static carousel,405.92,30509,341,6,263.41,0.0112,1.1904,0.0176,67.6533,0.6489,-247.4644,False,-0.6096,199.9864,-205.9336
+Prospecting - Interests,Lifestyle image,398.16,28849,254,4,139.87,0.0088,1.5676,0.0157,99.54,0.3513,-314.0205,False,-0.7887,125.6292,-272.5308
