@@ -14,7 +14,7 @@ I ran a Shopify store end to end, from product listings to paid acquisition, and
 
 ## What I did
 
-**Store operations.** Set up and ran the Shopify store: product pages, pricing, fulfillment and customer service. I used generative AI tools to streamline store workflows. Running a store is also what showed me how much time support takes, which is the problem my next project, [Sorted](https://github.com/markdc21/sorted-ai-helpdesk), an AI help desk for Shopify stores, solves.
+**Store operations.** Set up and ran the Shopify store: product pages, pricing, fulfillment and customer service. I used generative AI tools to streamline store workflows. Running the store also showed me how much time customer inquiries take, which led directly to my next project: [Sorted](https://github.com/markdc21/sorted-ai-helpdesk), an AI help desk I built to answer customer inquiries for Shopify stores.
 
 **Paid acquisition.** Built and managed Meta Ads campaigns, split between prospecting (new audiences) and retargeting (people who had already visited). I A/B tested creative assets and used the results to decide which ads to scale.
 
