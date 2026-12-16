@@ -100,4 +100,4 @@ Expected columns:
 - **Retargeting ROAS overstates what more spend would return.** The audience is small and already interested, so the toolkit caps how fast its budget can grow.
 - **Don't call a test from noise.** A creative only "wins" when the conversion difference is statistically significant.
 
-Tools: Shopify Analytics, Meta Ads Manager, Python (pandas, NumPy, Matplotlib), Bayesian A/B testing, pytest, GitHub Actions, Excel, generative AI tools.
+Tools: Shopify Analytics, Meta Ads Manager, Python, Bayesian A/B testing, pytest, GitHub Actions, Excel, generative AI tools.
