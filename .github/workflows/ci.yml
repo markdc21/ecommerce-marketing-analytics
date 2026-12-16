@@ -1,0 +1,21 @@
+name: Analysis
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pytest
+      - run: |
+          python src/campaign_analysis.py
+          python src/bayesian_tests.py
+          python src/ads_analysis.py
+      - run: pytest -q

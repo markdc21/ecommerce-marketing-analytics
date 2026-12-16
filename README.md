@@ -42,6 +42,18 @@ The Ads Manager export in [`data/meta/`](data/meta/) covers 11 sales campaigns a
 
 The funnel shows where to work next: 8% of landing page visitors added to cart, but only about half of checkouts were completed, which suggests checkout friction such as shipping cost or trust signals, although the pixel also misses some purchases.
 
+### Bayesian check: was the winner real, or luck?
+
+With budgets this small, a classic significance test often can't separate products in time to act. `src/bayesian_tests.py` fits a beta-binomial model to every product and answers the question a marketer actually asks: how likely is it that one product truly converts better?
+
+- **Knee brace vs. all other products:** there is a **>99.9% probability** the knee brace has the higher click-to-purchase rate, with a median lift of about 4.5x. Even the pessimistic 5th-percentile estimate is +118%. Scaling it was the right call.
+- **The red light mask had the best add-to-cart rate (19%)**, with an 84% probability of being the best product at that step, but only 2 of its 20 carts reached checkout. The product page worked; the price or checkout did not. That is a different fix from a bad ad.
+- **Method detail:** I use empirical-Bayes priors centered on the pooled rate. With a flat prior, a product with 39 clicks and no sales looks almost as likely to be "best" as the proven winner, which would have led to wasted spend.
+
+![Bayesian comparison](output/real_bayesian_knee_vs_rest.png)
+
+Full tables with credible intervals, probability-to-be-best and expected loss: [output/bayesian_results.md](output/bayesian_results.md).
+
 ## The analysis toolkit
 
 `src/ads_analysis.py` takes a Meta Ads Manager export and a Shopify orders export and answers the questions I asked every week:
@@ -80,4 +92,4 @@ Expected columns:
 - **Retargeting ROAS overstates what more spend would return.** The audience is small and already interested, so the toolkit caps how fast its budget can grow.
 - **Don't call a test from noise.** A creative only "wins" when the conversion difference is statistically significant.
 
-Tools: Shopify Analytics, Meta Ads Manager, Python (pandas, Matplotlib), Excel, generative AI tools.
+Tools: Shopify Analytics, Meta Ads Manager, Python (pandas, NumPy, Matplotlib), Bayesian A/B testing, pytest, GitHub Actions, Excel, generative AI tools.
