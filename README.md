@@ -1,6 +1,6 @@
 # E-commerce & Digital Marketing Analytics Project
 
-I ran a Shopify store end to end, from product listings to paid acquisition, and used its data to decide where each advertising dollar should go. This repository documents what I did and contains the analysis toolkit I use to evaluate paid social campaigns.
+I ran a Shopify store end to end, from product listings to paid acquisition, and used its data to decide where each advertising dollar should go. This repository documents what I did, analyzes my real Meta Ads campaign data, and includes a Python toolkit for judging paid social campaigns on profit rather than ROAS.
 
 **Status:** Ongoing (January 2025 to present) · Independent Project
 
@@ -10,7 +10,10 @@ I ran a Shopify store end to end, from product listings to paid acquisition, and
 |---|---|
 | Total store sales | **$4,000+** |
 | Best Meta Ads campaign | **2.4x ROAS** (every $1 of ad spend returned $2.40 in sales) |
-| Share of store sales from that campaign | **Majority** |
+| Products tested with paid ads | **6**, narrowed to 1 winner |
+| Winner's cost per purchase | **$51.50**, vs. $92 across all products |
+
+Sales and ROAS come from Shopify and Ads Manager. The campaign export below covers spend and the funnel; most of the store's sales came from the winning campaign.
 
 ## What I did
 
@@ -54,9 +57,14 @@ With budgets this small, a classic significance test often can't separate produc
 
 Full tables with credible intervals, probability-to-be-best and expected loss: [output/bayesian_results.md](output/bayesian_results.md).
 
+### What I would do next
+
+- Fix the checkout drop-off before adding spend: test a free-shipping threshold and trust badges against the current checkout.
+- Export daily, ad-level data with purchase values so the toolkit below runs on real numbers instead of the sample.
+
 ## The analysis toolkit
 
-`src/ads_analysis.py` takes a Meta Ads Manager export and a Shopify orders export and answers the questions I asked every week:
+`src/ads_analysis.py` takes a Meta Ads Manager export and a Shopify orders export and answers five questions:
 
 1. **Is each ad actually profitable?** ROAS alone is misleading. The script computes gross margin from the orders file and the **break-even ROAS** (1 ÷ margin). At a 60% margin an ad needs 1.66x just to break even, so a 1.5x ROAS ad loses money.
 2. **Where does the funnel leak?** Click-through rate, cost per click, click-to-purchase rate and cost per acquisition for every creative.
