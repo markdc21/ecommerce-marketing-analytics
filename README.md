@@ -2,7 +2,7 @@
 
 I ran a Shopify store end to end, from product listings to paid acquisition, and used its data to decide where each advertising dollar should go. This repository documents what I did, analyzes my real Meta Ads campaign data, and includes a Python toolkit for judging paid social campaigns on profit rather than ROAS.
 
-**Status:** Ongoing (January 2025 to present) · Independent Project
+**Status:** Completed (January 2025 to October 2026) · Independent Project
 
 ## Results
 
@@ -57,10 +57,10 @@ With budgets this small, a classic significance test often can't separate produc
 
 Full tables with credible intervals, probability-to-be-best and expected loss: [output/bayesian_results.md](output/bayesian_results.md).
 
-### What I would do next
+### What I would do differently
 
-- Fix the checkout drop-off before adding spend: test a free-shipping threshold and trust badges against the current checkout.
-- Export daily, ad-level data with purchase values so the toolkit below runs on real numbers instead of the sample.
+- Fix the checkout drop-off before scaling spend, by testing a free-shipping threshold and trust badges, since about half of started checkouts were abandoned.
+- Save daily, ad-level exports with purchase values from the start, so the toolkit below could run on the store's real numbers instead of a sample.
 
 ## The analysis toolkit
 
