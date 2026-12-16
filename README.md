@@ -20,6 +20,28 @@ I ran a Shopify store end to end, from product listings to paid acquisition, and
 
 **Measurement.** Tracked conversion rate, customer acquisition cost (CAC), average order value (AOV) and ROAS in Shopify Analytics and Ads Manager, and moved budget toward the ad sets that were profitable after product costs, not just the ones with the highest ROAS.
 
+## Campaign data: testing products to find a winner
+
+The Ads Manager export in [`data/meta/`](data/meta/) covers 11 sales campaigns across 6 products. It is a partial export (it leaves out some campaigns and the purchase-value column), so the totals below are a floor, and ROAS comes from Ads Manager directly rather than from this file.
+
+| | All products | Knee brace |
+|---|---|---|
+| Ad spend | $2,401 | $1,236 |
+| Impressions | 77,981 | 52,252 |
+| Link clicks (CTR) | 1,607 | 1,007 (1.93%) |
+| Adds to cart | 117 | 80 |
+| Checkouts started | 65 | 52 |
+| Purchases tracked by the Meta pixel | 26 | 24 |
+| Cost per purchase | $92 | **$51.50** |
+
+**How I used it.** I ran small test budgets on each product, then cut the ones that did not convert and moved the budget to the winner. The red light mask, EMS toning products, saffron supplement and tea tree product took $1,165 of spend between them and produced 2 tracked purchases. The knee brace produced 24 on about half of total spend, so it got the budget.
+
+![Product testing](output/real_product_testing.png)
+
+![Knee brace funnel](output/real_knee_brace_funnel.png)
+
+The funnel shows where to work next: 8% of landing page visitors added to cart, but only about half of checkouts were completed, which suggests checkout friction such as shipping cost or trust signals, although the pixel also misses some purchases.
+
 ## The analysis toolkit
 
 `src/ads_analysis.py` takes a Meta Ads Manager export and a Shopify orders export and answers the questions I asked every week:
@@ -32,7 +54,7 @@ I ran a Shopify store end to end, from product listings to paid acquisition, and
 
 ### Example output
 
-The repository ships with a **synthetic** sample in the same column layout as real exports, so the toolkit runs end to end. The numbers in these charts are invented and are not my store's results.
+The ad-level toolkit needs a daily, ad-level export with purchase values, which the export above does not include. Until that export is available, the repository ships with a **synthetic** sample in the same column layout as real exports, so the toolkit runs end to end. The numbers in these charts are invented and are not my store's results.
 
 ![ROAS by creative](output/roas_by_creative.png)
 
